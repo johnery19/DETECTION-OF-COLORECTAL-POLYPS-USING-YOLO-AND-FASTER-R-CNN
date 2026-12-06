@@ -47,7 +47,7 @@ This project trains and evaluates two object detection models to locate polyps a
 | F1-Score | **0.91** | 0.64 |
 | Inference time | **10.8 ms** | 86.5 ms |
 
-![Accuracy metrics comparison](images/COMPARE.png)
+![Accuracy metrics comparison](COMPARE.png)
 
 YOLOv8s outperformed Faster R-CNN on every metric and ran about eight times faster, making it the stronger candidate for real-time polyp detection in this study.
 
